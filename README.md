@@ -47,7 +47,8 @@ The expected functionality includes:
 - Correct output assertion when a sequence is detected.
 - Correct reset functionality.
 
-*Insert dual sequence detector simulation screenshot here.*
+<img width="314" height="149" alt="image" src="https://github.com/user-attachments/assets/3fc92e3d-cc5b-4ca2-a0e8-1a555c7ee763" />
+
 
 ### Even/Odd Consecutive Zero Detector
 
@@ -69,7 +70,8 @@ The expected functionality includes:
 - Correct output generation.
 - Correct reset functionality.
 
-*Insert even/odd consecutive zero detector simulation screenshot here.*
+<img width="316" height="172" alt="image" src="https://github.com/user-attachments/assets/80698956-0d2e-46ea-8502-b7857ab32cd7" />
+
 
 ---
 
@@ -151,7 +153,9 @@ The expected functionality includes:
 - No detection when fewer than three consecutive identical bits are received.
 - Correct reset functionality.
 
-*Insert consecutive sequence detector simulation screenshot here.*
+
+<img width="314" height="146" alt="image" src="https://github.com/user-attachments/assets/aef5847b-76f3-4b65-9b44-71f03b6f5202" />
+
 
 ---
 
